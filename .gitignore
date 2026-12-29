@@ -1,0 +1,26 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Rust
+backend/target/
+backend/uploads/
+uploads/
+**/*.rs.bk
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# OS / Editors
+.DS_Store
+.vscode/
+.idea/
+*.log
